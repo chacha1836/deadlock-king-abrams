@@ -1,8 +1,10 @@
 # King for Abrams
 
-**Deadlock · Free cosmetic mod by 茶茶 · v47.0.0-preview.1**　[简体中文](README.md) · [Credits and sources](CREDITS.md)
+**茶茶** · [Bilibili](https://space.bilibili.com/22899840) · [GitHub](https://github.com/chacha1836) · [Mod repository](https://github.com/chacha1836/deadlock-king-abrams)
 
-[GitHub Releases](https://github.com/chacha1836/deadlock-king-abrams/releases/tag/v47.0.0-preview.1) · [Gitee Releases](https://gitee.com/chacha1836/deadlock-king-abrams/releases/tag/v47.0.0-preview.1)
+**Deadlock · Free cosmetic mod by 茶茶 · v47.0.0-preview.2**　[简体中文](README.md) · [Credits and sources](CREDITS.md)
+
+[GitHub Releases](https://github.com/chacha1836/deadlock-king-abrams/releases/tag/v47.0.0-preview.2) · [Gitee Releases](https://gitee.com/chacha1836/deadlock-king-abrams/releases/tag/v47.0.0-preview.2)
 
 Choose **King-Abrams-V47-Preview.zip (64.4 MiB)** on either release page. Both sites carry the full mod. Source archives contain only guides and previews.
 
@@ -54,7 +56,7 @@ Inspired by the holographic police lines in *Cyberpunk 2077*. On landing, a gold
 | --- | --- |
 | ![Golden arcs at impact](slam.jpg) | ![Police tape after landing](tape.jpg) |
 
-*The case, head glitch, echoes and landing effects were checked against V47 gameplay footage. The case cover, figure close-up and color strip are Blender renders. Hero selection is a mockup. All 125 resources were checked offline against client 6968.*
+*The case, head glitch, echoes and landing effects were checked against V47 gameplay footage. The case cover, figure close-up and color strip are Blender renders. Hero selection is a mockup. All 125 game assets are identical to the recorded build. The VPK includes a separate comment-only credits file, with no runtime code.*
 
 ## Installation
 
@@ -85,7 +87,7 @@ Check for nested folders, duplicate extensions, a reset search path or conflicti
 
 | File | SHA-256 |
 | --- | --- |
-| King-Abrams-V47-Preview.zip | `311559127ce9529a09e3856307419d1930984371ad1e5055dca656d889d76e34` |
-| pak01_dir.vpk | `e13ca560e52767136953ce8023dee44b76013e74e385cd78f57fae81202c2562` |
+| GitHub · King-Abrams-V47-Preview.zip | `d7d313c6a1942425fce7fa5cb09d68e5d743a85f9ba56be24a50965afc64d64f` |
+| pak01_dir.vpk | `623f6e59d3fbddc61adbc0c9994b6d99ffa533a9864e97e32f718e85ab30019d` |
 
 Unofficial fan project. Image generation tools were used to create or edit some portraits and background art. See [credits and rights](CREDITS.md).

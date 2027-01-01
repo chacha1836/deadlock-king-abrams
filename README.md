@@ -1,8 +1,10 @@
 # 亚伯兰 × 微克（King）
 
-**《Deadlock》免费外观模组　·　茶茶　·　v47.0.0-preview.1 预览版**　｜　[English](README.en.md)　｜　[署名与素材来源](CREDITS.md)
+**茶茶**　·　[B 站主页](https://space.bilibili.com/22899840)　·　[GitHub](https://github.com/chacha1836)　·　[模组仓库](https://github.com/chacha1836/deadlock-king-abrams)
 
-[GitHub 下载](https://github.com/chacha1836/deadlock-king-abrams/releases/tag/v47.0.0-preview.1)　·　[Gitee 下载](https://gitee.com/chacha1836/deadlock-king-abrams/releases/tag/v47.0.0-preview.1)　·　[安装与卸载](#安装与卸载)
+**《Deadlock》免费外观模组　·　茶茶　·　v47.0.0-preview.2 预览版**　｜　[English](README.en.md)　｜　[署名与素材来源](CREDITS.md)
+
+[GitHub 下载](https://github.com/chacha1836/deadlock-king-abrams/releases/tag/v47.0.0-preview.2)　·　[Gitee 下载](https://gitee.com/chacha1836/deadlock-king-abrams/releases/tag/v47.0.0-preview.2)　·　[安装与卸载](#安装与卸载)
 
 在任一发行页选择附件 **`King-Abrams-V47-Preview.zip`（64.4 MiB）**。两个平台是同一份完整包，可直接拖进支持 ZIP 的管理器。「下载源码」里只有说明和预览图。
 
@@ -54,7 +56,7 @@
 | --- | --- |
 | ![落地的金色电弧与冲击波](slam.jpg) | ![黄黑警戒线围住落点](tape.jpg) |
 
-*已对照 V47 雪地实录检查开箱、头部故障、七色残影和落地特效。实机图截自录屏。闭箱、手办近景和七色示意使用 Blender 渲染，选角图为界面模拟。客户端 6968，离线回读 125 项资源。*
+*已对照 V47 雪地实录检查开箱、头部故障、七色残影和落地特效。实机图截自录屏。闭箱、手办近景和七色示意使用 Blender 渲染，选角图为界面模拟。客户端 6968。署名版与录屏版的 125 项游戏资源逐项一致，VPK 内另附一份只含注释的作者信息。*
 
 ## 安装与卸载
 
@@ -89,7 +91,7 @@ Game    citadel
 
 | 文件 | SHA-256 |
 | --- | --- |
-| King-Abrams-V47-Preview.zip | `311559127ce9529a09e3856307419d1930984371ad1e5055dca656d889d76e34` |
-| pak01_dir.vpk | `e13ca560e52767136953ce8023dee44b76013e74e385cd78f57fae81202c2562` |
+| GitHub · King-Abrams-V47-Preview.zip | `d7d313c6a1942425fce7fa5cb09d68e5d743a85f9ba56be24a50965afc64d64f` |
+| pak01_dir.vpk | `623f6e59d3fbddc61adbc0c9994b6d99ffa533a9864e97e32f718e85ab30019d` |
 
 非官方玩家作品。部分头像和背景使用图像生成工具制作或编辑。第三方角色、商标及素材归各自权利人所有。[完整署名与使用说明](CREDITS.md)

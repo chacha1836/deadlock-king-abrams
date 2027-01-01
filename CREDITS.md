@@ -1,6 +1,8 @@
 # 署名与素材说明 / Credits and assets
 
-**亚伯兰 × 微克（King） · v47.0.0-preview.1 预览版**
+**茶茶**　·　[B 站主页](https://space.bilibili.com/22899840)　·　[GitHub](https://github.com/chacha1836)　·　[模组仓库](https://github.com/chacha1836/deadlock-king-abrams)
+
+**亚伯兰 × 微克（King） · v47.0.0-preview.2 预览版**
 
 免费、非官方的玩家作品。与 Valve、CD PROJEKT RED、TRIGGER 及 Netflix 无隶属或合作关系。
 
