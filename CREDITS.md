@@ -1,6 +1,6 @@
 # 署名与素材说明 / Credits and assets
 
-**亚伯兰 × 微克（King） · V42 Beta**
+**亚伯兰 × 微克（King） · v44.0.0 正式版**
 
 免费、非官方的玩家作品。与 Valve、CD PROJEKT RED、TRIGGER 及 Netflix 无隶属或合作关系。
 
@@ -10,7 +10,7 @@ A free, unofficial fan project. No affiliation with or endorsement by Valve, CD 
 
 | 名称 / Name | 贡献或参考范围 / Role |
 | --- | --- |
-| chacha1836 | 项目方向、造型和配色选择、参考资料、游戏测试与版本发布。Creative direction, reference selection, in-game feedback on earlier builds and distribution. |
+| 茶茶（chacha1836） | 项目方向、造型和配色选择、参考资料、游戏测试与版本发布。Creative direction, reference selection, in-game feedback on earlier builds and distribution. |
 | Valve | [Deadlock](https://store.steampowered.com/app/1422450/Deadlock/) 的亚伯兰、骨架、挂点、动作、界面与粒子系统。包内含适配和修改过的游戏资源。Abrams, rig, attachments, animations, UI and particle systems. This build includes adapted game resources. |
 | CD PROJEKT RED、TRIGGER、Netflix | [Cyberpunk: Edgerunners 2](https://www.cyberpunk.net/en/edgerunners2) 角色与世界观参考。造型和部分头像参考官方图片及动画截帧。Character and setting references, including promotional images and animation frames used for the design and some portrait edits. |
 | AlcastHQ | [武器与服装角度参考 / Weapon and outfit reference images](https://alcasthq.com/cp2077-weak-kingsley-build/). |
@@ -19,6 +19,8 @@ A free, unofficial fan project. No affiliation with or endorsement by Valve, CD 
 项目使用 Blender 制作角色、服装、左轮和赛博书，为亚伯兰适配骨架与挂点。制作及验证工具包括 BlenderSource2Tools、Source 2 Viewer / ValveResourceFormat 和 Reduced CSDK。
 
 The character, coat, revolver and cyber book were built in Blender to fit Abrams. The production and validation tools included BlenderSource2Tools, Source 2 Viewer / ValveResourceFormat and Reduced CSDK.
+
+技能视觉参考了摩羯的骇入裂纹、斯安威斯坦的人形残影和夜之城警局的全息警戒线。The visual inspirations include the hacking fractures, Sandevistan afterimages and NCPD holographic cordons from the Cyberpunk universe.
 
 ## 美术与制作流程 / Artwork and production
 

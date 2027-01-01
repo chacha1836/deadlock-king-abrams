@@ -1,60 +1,73 @@
 # King for Abrams
 
-**V42 Beta** · [Download on GitHub](https://github.com/chacha1836/deadlock-king-abrams/releases/tag/v42.0.0-beta.1) · [Download on Gitee](https://gitee.com/chacha1836/deadlock-king-abrams/releases/tag/v42.0.0-beta.1) · [简体中文](README.md) · [Credits and sources](CREDITS.md)
+**Deadlock · Free cosmetic mod by 茶茶 · v44.0.0 stable**　[简体中文](README.md) · [Credits and sources](CREDITS.md)
 
-Choose **`King-Abrams-V42-Beta.zip` (63.5 MiB)** under the release assets on either site. Both mirrors carry the same build. The automatic source archives contain only documentation and previews.
+[GitHub Releases](https://github.com/chacha1836/deadlock-king-abrams/releases/tag/v44.0.0) · [Gitee Releases](https://gitee.com/chacha1836/deadlock-king-abrams/releases/tag/v44.0.0)
 
-![Selection mockup with King and his revolver in a red-lit carriage](selection.png)
+Choose **King-Abrams-v44.0.0.zip (63.4 MiB)** on either release page. Both mirrors carry the same complete package. The automatic source archives only contain documentation and previews.
 
-*Selection mockup. Select Abrams under his usual in-game name.*
+![Selection mockup of King with the gold and black revolver in a red-lit carriage](selection.png)
 
-A free, unofficial cosmetic mod for Deadlock. King wears a white high-collared coat and round red glasses. A gold-and-black revolver and an electronic book replace Abrams’ equipment. The selection screen pairs a red-lit carriage with yellow ability icons. The HUD includes normal, critical-health and on-fire portraits, with a horizontal glitch effect on the last one.
+## Features
 
-## What's in V42
+- **Character and equipment** — Pick Abrams to play as King in a high-collared white coat and round red glasses. He carries a black and gold revolver and an electronic book with glowing teal edges. The left hand keeps the book animation.
+- **Selection and HUD** — The selection screen uses a red-lit carriage, cyberpunk trim and yellow skill icons. Abrams keeps his in-game name. The HUD has separate normal, low-health and on-fire portraits. The on-fire portrait shows horizontal facial glitches.
+- **Cosmetic only** — The passive, damage, range, timing and original game audio are unchanged. Includes bright lights, high contrast and short flashes.
 
-| Siphon Life | Seismic Impact |
+### 1 · Siphon Life — Hacking fractures
+
+Inspired by the rogue AI hacking sequence in the Cyberpunk animation, three broken pink rings move at different speeds. A red cybernetic eye marks each affected target and forked beams flow back to the book.
+
+| Siphon radius and target eye | Facial interference |
 | :---: | :---: |
-| ![A raised lime and red ring with yellow direction markers](siphon.png) | ![Projected shockwaves, electric arcs and eight segments of police tape](impact.png) |
-| The raised ring separates thicker lime blades, red strips and yellow arrows. The face glitch and return beams remain. | Gold and orange waves project onto the ground. Raised arcs and eight sections of police tape frame the impact. The tape fades about two seconds after landing. |
+| ![Cracks, red eye and book](siphon.png) | ![Horizontal tears and horn-shaped fragments](breach.png) |
 
-*Offline Blender previews of V42. In-game brightness, clipping and projection still need testing. The lingering tape is a visual aftershock only.*
+The caster's face breaks into horizontal strips, suggesting cybernetic optics scrambling a surveillance feed. Dark-edged pink shards rise past the temples with flashes of yellow-green. The effect pulses at activation and again as the head rises, then recurs briefly during the cast.
 
-Shoulder Charge retains its layered afterimages. The passive ability, gameplay values and audio are unchanged. **Contains flashes, high-contrast red and green effects and brief visual distortion.**
+### 2 · Shoulder Charge — Sandevistan
 
-## Install or remove
+Inspired by high-speed movement in *Cyberpunk: Edgerunners*. A new silhouette appears about every 0.14 seconds. Three running poses fade from mint through electric blue to purple behind the real character. View from the side to see their spacing. Charge speed and game time stay the same.
 
-Exit Deadlock. Disable earlier King versions and standalone portrait, selection and ability packs. Use one method only.
+![Colored silhouettes behind King](dash.png)
 
-**Mod manager** — Extract the ZIP, import `pak01_dir.vpk`, enable it and apply changes. To uninstall, remove this entry in the manager.
+### 4 · Seismic Impact — NCPD cordon
 
-**Manual install on Windows**
+Inspired by the holographic police lines in *Cyberpunk 2077*. On landing, a golden ground wave spreads out with electric arcs and an orange-red aftershock. Eight sections of yellow and black police tape surround the impact for about two seconds. This is a visual echo and does not indicate lingering damage.
 
-1. In Steam, right-click **Deadlock → Manage → Browse local files**.
-2. Extract the ZIP. Copy only `pak01_dir.vpk` into `game\citadel\addons`. Create `addons` if needed. If the filename is taken, use a free two-digit number such as `pak02_dir.vpk` and note the filename. **Never overwrite other mods or the base VPK in the parent folder.**
-3. Open `game\citadel\gameinfo.gi`. Under `FileSystem → SearchPaths`, check the order below. If already correct, skip this step. Otherwise back up the file outside the game folder, then add or move the first line above the second. Preserve the other entries and the `.gi` extension.
+![Impact wave and eight-section police cordon](impact.png)
+
+*Selection mockup and offline Blender renders. The landing effect carries over from V42. V44 was checked against client 6968 and all 122 resources were verified offline. This build still needs in-game testing. Brightness and occlusion may vary.*
+
+## Installation
+
+Close Deadlock and disable earlier King builds or overlapping character, HUD and effect packs. Pick one installation method. The ZIP contains one VPK, instructions and credits. No timer or automatic removal.
+
+### Mod manager
+
+1. In [Deadlock Mod Manager](https://docs.deadlockmods.app/using-mod-manager/library), choose **Mods Library → Add Local Mod**.
+2. Drop **King-Abrams-v44.0.0.zip**, confirm, enable and apply. If your manager accepts VPKs only, extract and import just `pak01_dir.vpk`.
+3. Start Deadlock and pick Abrams in the training area. Check the red carriage, siphon eye, charge and landing effects.
+
+### Manual installation on Windows
+
+1. In Steam, right-click Deadlock → Manage → Browse local files.
+2. Extract only `pak01_dir.vpk` to `game\citadel\addons`. Create the folder if missing. If the name is in use, pick a free number such as `pak02_dir.vpk` and remember it. Never overwrite another mod or a file in the parent directory.
+3. Check `FileSystem → SearchPaths` in `game\citadel\gameinfo.gi`. If needed, back up the file outside the game directory before adding or moving the first line above the second. Keep the other paths and the .gi extension.
 
 ```text
 Game    citadel/addons
 Game    citadel
 ```
 
-4. Restart and select Abrams in the sandbox. Check the separation of the three ring colors and compare landings on flat ground and slopes.
+**Update or uninstall** — Close the game. Disable or remove the mod and apply in your manager, or move out only the VPK you installed manually. For updates, install the new version afterward. Leave any paths used by other mods intact.
 
-For manual removal, exit the game and move only the VPK you added out of `addons`. Remove the old version before installing an update. Keep shared paths used by other mods.
+## Support
 
-## Compatibility and feedback
+Check for nested folders, duplicate extensions, a reset search path or conflicting HUD, hero and particle mods. Steep terrain may obscure parts of ground effects. Echoes may overlap when viewed from directly behind. Include game version, graphics settings, installation method and a redacted screenshot in [GitHub Issues](https://github.com/chacha1836/deadlock-king-abrams/issues) or [Gitee Issues](https://gitee.com/chacha1836/deadlock-king-abrams/issues).
 
-- If the mod does not load, check for an extra subfolder, a double `.vpk` extension or an update that reset the search path.
-- For a broken UI, missing effects or red errors, temporarily disable overlapping selection, HUD, Abrams model and effect mods. Some UI styles and particles are shared.
-- Steep slopes and steps may obscure the cordon. Please report your game build, graphics settings, installation method, ability and terrain on [GitHub](https://github.com/chacha1836/deadlock-king-abrams/issues) or [Gitee](https://gitee.com/chacha1836/deadlock-king-abrams/issues). Redact personal information in screenshots.
-
-## File verification
-
-Packaged on 2027-01-01. All 122 resource entries were read back and checked. The ZIP contains one VPK, bilingual instructions and credits.
-
-| V42 Beta | SHA-256 |
+| File | SHA-256 |
 | --- | --- |
-| GitHub ZIP | `da12b2a79debf5b76f0b0469434b19256e61b0bd133e1a6a6745cd41d52d917c` |
-| VPK | `8769da1e4652bbbd2dfce540fedd032f0a43e4d8e5968afb857a9ff5d4777819` |
+| GitHub · King-Abrams-v44.0.0.zip | `73354b6e06180ce3a4638e7dc229f85d1de370978df0302240c7ba4096091717` |
+| pak01_dir.vpk | `7c7de6330aec351b5f28dfeb46a40195faef352c71b0e9ec1ae2915c4125f3f2` |
 
-Image generation tools were used to create or edit some portraits and the carriage background. Characters and third-party assets belong to their respective owners. [Full credits and disclosure](CREDITS.md)
+Unofficial fan project. Image generation tools were used to create or edit some portraits and background art. See [credits and rights](CREDITS.md).
