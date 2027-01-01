@@ -27,7 +27,7 @@ Choose **King-Abrams-V47-Preview.zip (64.4 MiB)** on either release page. Both s
 ![In-game close-up of King with the revolver](king.jpg)
 
 - **Character and equipment** — King wears a high-collared white coat and round red glasses. He carries a black and gold revolver. The case follows the original book animations.
-- **Selection and HUD** — The selection screen uses a red-lit carriage, cyberpunk trim and yellow skill icons. Abrams keeps his in-game name. The HUD has separate normal, low-health and on-fire portraits. The on-fire portrait shows horizontal facial glitches.
+- **Selection and HUD** — The selection screen uses a red-lit carriage, cyberpunk trim and yellow skill icons. Abrams keeps his in-game name. The normal portrait has red glasses. At low health, the lenses turn pale and the face shows cuts. The on-fire portrait features a grin and red lenses. It stayed static in testing. The animated head distortion appears on the character model during Siphon Life.
 - **Cosmetic only** — The passive, damage, range, timing and original game audio are unchanged. Includes bright lights, high contrast and short flashes.
 
 ### 1 · Siphon Life — Capri
