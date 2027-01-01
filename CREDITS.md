@@ -2,7 +2,7 @@
 
 **茶茶**　·　[B 站主页](https://space.bilibili.com/22899840)　·　[GitHub](https://github.com/chacha1836)　·　[模组仓库](https://github.com/chacha1836/deadlock-king-abrams)
 
-**亚伯兰 × 微克（King） · v47.0.0-preview.2 预览版**
+**亚伯兰 × 微克（King） · v47.0.0-preview.3 预览版**
 
 免费、非官方的玩家作品。与 Valve、CD PROJEKT RED、TRIGGER 及 Netflix 无隶属或合作关系。
 
@@ -26,10 +26,9 @@ The character, coat, revolver, Arasaka case and animated Capri figure were built
 
 技能视觉参考了摩羯的骇入裂纹、斯安威斯坦的人形残影和夜之城警局的全息警戒线。The visual inspirations include the hacking fractures, Sandevistan afterimages and NCPD holographic cordons from the Cyberpunk universe.
 
-## 美术与制作流程 / Artwork and production
+## 画面与预览来源 / Art and previews
 
-- 选角竖卡、对局头像和车厢背景使用图像生成工具制作或编辑。低血量头像参考了动画截帧。选角大图将模型渲染与背景分层组合。Image generation tools were used to create or edit the selection card, HUD portraits and carriage backdrop. The low-health portrait uses an animation frame as a reference. The selection art layers a model render over the backdrop.
-- 建模、材质、界面和粒子效果由脚本辅助制作。打包时逐项校验游戏资源。Scripts supported modeling, material creation, interface work and particle effects. The build process verified the individual game resources.
+- 低血量头像参考了动画截帧。选角大图由角色模型渲染和车厢背景分层合成。The low-health portrait references a frame from the animation. The selection preview combines a character render with a carriage backdrop.
 - 雪地实机截图及开箱动图来自茶茶提供的 V47 游戏录屏。闭箱、投影近景及七色示意由 Blender 渲染。未附加音乐、配音或替换音效。Gameplay stills and the opening GIF are from the supplied V47 recording. The closed case, figure close-up and color strip are Blender renders. No music, voice clips or replacement audio are bundled.
 
 ## 使用范围 / Rights

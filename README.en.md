@@ -2,11 +2,13 @@
 
 **茶茶** · [Bilibili](https://space.bilibili.com/22899840) · [GitHub](https://github.com/chacha1836) · [Mod repository](https://github.com/chacha1836/deadlock-king-abrams)
 
-**Deadlock · Free cosmetic mod by 茶茶 · v47.0.0-preview.2**　[简体中文](README.md) · [Credits and sources](CREDITS.md)
+**Deadlock · Free cosmetic mod by 茶茶 · v47.0.0-preview.3**　[简体中文](README.md) · [Credits and references](CREDITS.md)
 
-[GitHub Releases](https://github.com/chacha1836/deadlock-king-abrams/releases/tag/v47.0.0-preview.2) · [Gitee Releases](https://gitee.com/chacha1836/deadlock-king-abrams/releases/tag/v47.0.0-preview.2)
+[GitHub Releases](https://github.com/chacha1836/deadlock-king-abrams/releases/tag/v47.0.0-preview.3) · [Gitee Releases](https://gitee.com/chacha1836/deadlock-king-abrams/releases/tag/v47.0.0-preview.3)
 
 Choose **King-Abrams-V47-Preview.zip (64.4 MiB)** on either release page. Both sites carry the full mod. Source archives contain only guides and previews.
+
+**Preview 3 updates the documentation and credits only. If you have Preview 2 installed, you can keep it.**
 
 ## V47 · Capri in the Arasaka case
 
@@ -32,7 +34,7 @@ Choose **King-Abrams-V47-Preview.zip (64.4 MiB)** on either release page. Both s
 
 ### 1 · Siphon Life — Capri
 
-The rogue AI's hacking effect inspired the fractured pink rings. A red cybernetic eye marks the target and forked beams return to the case. Interference runs from King's hairline to his chin throughout the cast, as if a surveillance camera were losing track of his face.
+Capri’s hacking effect inspired the fractured pink rings. A red cybernetic eye marks the target and forked beams return to the case. Interference runs from King's hairline to his chin throughout the cast, as if a surveillance camera were losing track of his face.
 
 | Siphon radius | Full-head interference and Capri |
 | --- | --- |
@@ -87,7 +89,7 @@ Check for nested folders, duplicate extensions, a reset search path or conflicti
 
 | File | SHA-256 |
 | --- | --- |
-| GitHub · King-Abrams-V47-Preview.zip | `d7d313c6a1942425fce7fa5cb09d68e5d743a85f9ba56be24a50965afc64d64f` |
+| King-Abrams-V47-Preview.zip | `799440b1770922f832130d282a21bbae8845228ed85789e11e73bdc3c7bf4e5a` |
 | pak01_dir.vpk | `623f6e59d3fbddc61adbc0c9994b6d99ffa533a9864e97e32f718e85ab30019d` |
 
-Unofficial fan project. Image generation tools were used to create or edit some portraits and background art. See [credits and rights](CREDITS.md).
+Unofficial fan project. See [credits and rights](CREDITS.md).

@@ -2,11 +2,13 @@
 
 **茶茶**　·　[B 站主页](https://space.bilibili.com/22899840)　·　[GitHub](https://github.com/chacha1836)　·　[模组仓库](https://github.com/chacha1836/deadlock-king-abrams)
 
-**《Deadlock》免费外观模组　·　茶茶　·　v47.0.0-preview.2 预览版**　｜　[English](README.en.md)　｜　[署名与素材来源](CREDITS.md)
+**《Deadlock》免费外观模组　·　茶茶　·　v47.0.0-preview.3 预览版**　｜　[English](README.en.md)　｜　[署名与素材来源](CREDITS.md)
 
-[GitHub 下载](https://github.com/chacha1836/deadlock-king-abrams/releases/tag/v47.0.0-preview.2)　·　[Gitee 下载](https://gitee.com/chacha1836/deadlock-king-abrams/releases/tag/v47.0.0-preview.2)　·　[安装与卸载](#安装与卸载)
+[GitHub 下载](https://github.com/chacha1836/deadlock-king-abrams/releases/tag/v47.0.0-preview.3)　·　[Gitee 下载](https://gitee.com/chacha1836/deadlock-king-abrams/releases/tag/v47.0.0-preview.3)　·　[安装与卸载](#安装与卸载)
 
 在任一发行页选择附件 **`King-Abrams-V47-Preview.zip`（64.4 MiB）**。两个平台是同一份完整包，可直接拖进支持 ZIP 的管理器。「下载源码」里只有说明和预览图。
+
+**预览版 3 只更新说明和署名。已安装预览版 2 的玩家无需重装。**
 
 ## V47 · 打开荒坂箱，唤出摩羯
 
@@ -32,7 +34,7 @@
 
 ### 一技能 · 生命汲取　摩羯骇入
 
-灵感来自《赛博朋克》动画里流窜 AI 摩羯的骇入裂纹。范围边缘亮起玫红断线，目标身上出现红色义眼，分叉光束向箱体回流。施法期间，微克从发顶到下颌持续出现横向错位和尖角碎片，模拟义眼干扰监控的效果。
+灵感来自《赛博朋克》动画里摩羯的骇入裂纹。范围边缘亮起玫红断线，目标身上出现红色义眼，分叉光束向箱体回流。施法期间，微克从发顶到下颌持续出现横向错位和尖角碎片，模拟义眼干扰监控的效果。
 
 | 生命汲取范围 | 全头故障和箱体投影 |
 | --- | --- |
@@ -91,7 +93,7 @@ Game    citadel
 
 | 文件 | SHA-256 |
 | --- | --- |
-| GitHub · King-Abrams-V47-Preview.zip | `d7d313c6a1942425fce7fa5cb09d68e5d743a85f9ba56be24a50965afc64d64f` |
+| King-Abrams-V47-Preview.zip | `799440b1770922f832130d282a21bbae8845228ed85789e11e73bdc3c7bf4e5a` |
 | pak01_dir.vpk | `623f6e59d3fbddc61adbc0c9994b6d99ffa533a9864e97e32f718e85ab30019d` |
 
-非官方玩家作品。部分头像和背景使用图像生成工具制作或编辑。第三方角色、商标及素材归各自权利人所有。[完整署名与使用说明](CREDITS.md)
+非官方玩家作品。第三方角色、商标及素材归各自权利人所有。[完整署名与使用说明](CREDITS.md)
