@@ -8,7 +8,11 @@ Choose **King-Abrams-V47-Preview.zip (64.4 MiB)** on either release page. Both s
 
 ## V47 · Capri in the Arasaka case
 
-![Capri changes poses and her geometric panels rearrange over the open case](capri.gif)
+![In-game footage of the case opening in the snow](cast.gif)
+
+*In-game footage above. The close-up below is a model render showing the face and moving facets.*
+
+![Animated Capri close-up](capri.gif)
 
 **Pick Abrams and activate Siphon Life.** The book in his left hand becomes an Arasaka case. When the lid opens, Capri hovers over the center. She tilts her head, raises her hands and changes expression as pink, green and black facets break apart and reassemble. The three-second animation loops until the cast ends.
 
@@ -18,6 +22,8 @@ Choose **King-Abrams-V47-Preview.zip (64.4 MiB)** on either release page. Both s
 
 ## Features
 
+![In-game close-up of King with the revolver](king.jpg)
+
 - **Character and equipment** — King wears a high-collared white coat and round red glasses. He carries a black and gold revolver. The case follows the original book animations.
 - **Selection and HUD** — The selection screen uses a red-lit carriage, cyberpunk trim and yellow skill icons. Abrams keeps his in-game name. The HUD has separate normal, low-health and on-fire portraits. The on-fire portrait shows horizontal facial glitches.
 - **Cosmetic only** — The passive, damage, range, timing and original game audio are unchanged. Includes bright lights, high contrast and short flashes.
@@ -26,19 +32,29 @@ Choose **King-Abrams-V47-Preview.zip (64.4 MiB)** on either release page. Both s
 
 The rogue AI's hacking effect inspired the fractured pink rings. A red cybernetic eye marks the target and forked beams return to the case. Interference runs from King's hairline to his chin throughout the cast, as if a surveillance camera were losing track of his face.
 
+| Siphon radius | Full-head interference and Capri |
+| --- | --- |
+| ![Pink ring](pulse.jpg) | ![Head glitch and case](glitch.jpg) |
+
 ### 2 · Shoulder Charge — Sandevistan
 
 The first echo appears immediately. A new silhouette follows every 0.045 seconds and lasts about 0.68 seconds. The trail fades from red through orange, yellow, mint, cyan and blue to violet. Watch from the side or turn a corner to see each figure overlap the next.
 
-![Seven-color trail during Shoulder Charge](seven.png)
+![Turning in the snow with a continuous trail](charge.jpg)
+
+*Color sequence shown in a model render*
+
+![Seven-color order](seven.png)
 
 ### 4 · Seismic Impact — NCPD cordon
 
 Inspired by the holographic police lines in *Cyberpunk 2077*. On landing, a golden ground wave spreads out with electric arcs and an orange-red aftershock. Eight sections of yellow and black police tape surround the impact for about two seconds. This is a visual echo and does not indicate lingering damage.
 
-![Impact wave and eight-section police cordon](impact.png)
+| Impact | Cordon |
+| --- | --- |
+| ![Golden arcs at impact](slam.jpg) | ![Police tape after landing](tape.jpg) |
 
-*The previews use Blender renders and a selection mockup. All 125 resources were checked offline against client 6968. In-game lighting and occlusion vary.*
+*The case, head glitch, echoes and landing effects were checked against V47 gameplay footage. The case cover, figure close-up and color strip are Blender renders. Hero selection is a mockup. All 125 resources were checked offline against client 6968.*
 
 ## Installation
 
