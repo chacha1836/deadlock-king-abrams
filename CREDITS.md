@@ -1,6 +1,6 @@
 # 署名与素材说明 / Credits and assets
 
-**亚伯兰 × 微克（King） · v44.0.0 正式版**
+**亚伯兰 × 微克（King） · v47.0.0-preview.1 预览版**
 
 免费、非官方的玩家作品。与 Valve、CD PROJEKT RED、TRIGGER 及 Netflix 无隶属或合作关系。
 
@@ -16,9 +16,11 @@ A free, unofficial fan project. No affiliation with or endorsement by Valve, CD 
 | AlcastHQ | [武器与服装角度参考 / Weapon and outfit reference images](https://alcasthq.com/cp2077-weak-kingsley-build/). |
 | Propstore、DriveLife | 护膝外形参考。Knee protection silhouette references. |
 
-项目使用 Blender 制作角色、服装、左轮和赛博书，为亚伯兰适配骨架与挂点。制作及验证工具包括 BlenderSource2Tools、Source 2 Viewer / ValveResourceFormat 和 Reduced CSDK。
+项目使用 Blender 制作角色、服装、左轮、荒坂箱和摩羯手办，为亚伯兰适配骨架与挂点。制作及验证工具包括 BlenderSource2Tools、Source 2 Viewer / ValveResourceFormat 和 Reduced CSDK。
 
-The character, coat, revolver and cyber book were built in Blender to fit Abrams. The production and validation tools included BlenderSource2Tools, Source 2 Viewer / ValveResourceFormat and Reduced CSDK.
+The character, coat, revolver, Arasaka case and animated Capri figure were built in Blender to fit Abrams. The production and validation tools included BlenderSource2Tools, Source 2 Viewer / ValveResourceFormat and Reduced CSDK.
+
+摩羯的造型与动作参考了玩家提供的截图、动画片段和[官方造型指南](https://cyberpunk.cdn.cdpr.app/cosplay-guides/CAPRI_COSPLAY_GUIDE_ZHS.pdf)。手办网格、骨骼和动作专为本模组制作。The miniature uses custom geometry and animation based on supplied frames and the official character guide.
 
 技能视觉参考了摩羯的骇入裂纹、斯安威斯坦的人形残影和夜之城警局的全息警戒线。The visual inspirations include the hacking fractures, Sandevistan afterimages and NCPD holographic cordons from the Cyberpunk universe.
 

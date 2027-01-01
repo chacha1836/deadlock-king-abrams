@@ -1,34 +1,36 @@
 # King for Abrams
 
-**Deadlock · Free cosmetic mod by 茶茶 · v44.0.0 stable**　[简体中文](README.md) · [Credits and sources](CREDITS.md)
+**Deadlock · Free cosmetic mod by 茶茶 · v47.0.0-preview.1**　[简体中文](README.md) · [Credits and sources](CREDITS.md)
 
-[GitHub Releases](https://github.com/chacha1836/deadlock-king-abrams/releases/tag/v44.0.0) · [Gitee Releases](https://gitee.com/chacha1836/deadlock-king-abrams/releases/tag/v44.0.0)
+[GitHub Releases](https://github.com/chacha1836/deadlock-king-abrams/releases/tag/v47.0.0-preview.1) · [Gitee Releases](https://gitee.com/chacha1836/deadlock-king-abrams/releases/tag/v47.0.0-preview.1)
 
-Choose **King-Abrams-v44.0.0.zip (63.4 MiB)** on either release page. Both mirrors carry the same complete package. The automatic source archives only contain documentation and previews.
+Choose **King-Abrams-V47-Preview.zip (64.4 MiB)** on either release page. Both sites carry the full mod. Source archives contain only guides and previews.
 
-![Selection mockup of King with the gold and black revolver in a red-lit carriage](selection.png)
+## V47 · Capri in the Arasaka case
+
+![Capri changes poses and her geometric panels rearrange over the open case](capri.gif)
+
+**Pick Abrams and activate Siphon Life.** The book in his left hand becomes an Arasaka case. When the lid opens, Capri hovers over the center. She tilts her head, raises her hands and changes expression as pink, green and black facets break apart and reassemble. The three-second animation loops until the cast ends.
+
+| Closed case | Hero selection |
+| --- | --- |
+| ![Arasaka case and cyan light strips](case.png) | ![King with a gold and black revolver](selection.png) |
 
 ## Features
 
-- **Character and equipment** — Pick Abrams to play as King in a high-collared white coat and round red glasses. He carries a black and gold revolver and an electronic book with glowing teal edges. The left hand keeps the book animation.
+- **Character and equipment** — King wears a high-collared white coat and round red glasses. He carries a black and gold revolver. The case follows the original book animations.
 - **Selection and HUD** — The selection screen uses a red-lit carriage, cyberpunk trim and yellow skill icons. Abrams keeps his in-game name. The HUD has separate normal, low-health and on-fire portraits. The on-fire portrait shows horizontal facial glitches.
 - **Cosmetic only** — The passive, damage, range, timing and original game audio are unchanged. Includes bright lights, high contrast and short flashes.
 
-### 1 · Siphon Life — Hacking fractures
+### 1 · Siphon Life — Capri
 
-Inspired by the rogue AI hacking sequence in the Cyberpunk animation, three broken pink rings move at different speeds. A red cybernetic eye marks each affected target and forked beams flow back to the book.
-
-| Siphon radius and target eye | Facial interference |
-| :---: | :---: |
-| ![Cracks, red eye and book](siphon.png) | ![Horizontal tears and horn-shaped fragments](breach.png) |
-
-The caster's face breaks into horizontal strips, suggesting cybernetic optics scrambling a surveillance feed. Dark-edged pink shards rise past the temples with flashes of yellow-green. The effect pulses at activation and again as the head rises, then recurs briefly during the cast.
+The rogue AI's hacking effect inspired the fractured pink rings. A red cybernetic eye marks the target and forked beams return to the case. Interference runs from King's hairline to his chin throughout the cast, as if a surveillance camera were losing track of his face.
 
 ### 2 · Shoulder Charge — Sandevistan
 
-Inspired by high-speed movement in *Cyberpunk: Edgerunners*. A new silhouette appears about every 0.14 seconds. Three running poses fade from mint through electric blue to purple behind the real character. View from the side to see their spacing. Charge speed and game time stay the same.
+The first echo appears immediately. A new silhouette follows every 0.045 seconds and lasts about 0.68 seconds. The trail fades from red through orange, yellow, mint, cyan and blue to violet. Watch from the side or turn a corner to see each figure overlap the next.
 
-![Colored silhouettes behind King](dash.png)
+![Seven-color trail during Shoulder Charge](seven.png)
 
 ### 4 · Seismic Impact — NCPD cordon
 
@@ -36,7 +38,7 @@ Inspired by the holographic police lines in *Cyberpunk 2077*. On landing, a gold
 
 ![Impact wave and eight-section police cordon](impact.png)
 
-*Selection mockup and offline Blender renders. The landing effect carries over from V42. V44 was checked against client 6968 and all 122 resources were verified offline. This build still needs in-game testing. Brightness and occlusion may vary.*
+*The previews use Blender renders and a selection mockup. All 125 resources were checked offline against client 6968. In-game lighting and occlusion vary.*
 
 ## Installation
 
@@ -45,8 +47,8 @@ Close Deadlock and disable earlier King builds or overlapping character, HUD and
 ### Mod manager
 
 1. In [Deadlock Mod Manager](https://docs.deadlockmods.app/using-mod-manager/library), choose **Mods Library → Add Local Mod**.
-2. Drop **King-Abrams-v44.0.0.zip**, confirm, enable and apply. If your manager accepts VPKs only, extract and import just `pak01_dir.vpk`.
-3. Start Deadlock and pick Abrams in the training area. Check the red carriage, siphon eye, charge and landing effects.
+2. Drop **King-Abrams-V47-Preview.zip**, confirm, enable and apply. If your manager accepts VPKs only, extract and import just `pak01_dir.vpk`.
+3. Start Deadlock and pick Abrams in the training area. Check the red carriage, case opening, Capri, red eye, charge and landing effects.
 
 ### Manual installation on Windows
 
@@ -67,7 +69,7 @@ Check for nested folders, duplicate extensions, a reset search path or conflicti
 
 | File | SHA-256 |
 | --- | --- |
-| GitHub · King-Abrams-v44.0.0.zip | `73354b6e06180ce3a4638e7dc229f85d1de370978df0302240c7ba4096091717` |
-| pak01_dir.vpk | `7c7de6330aec351b5f28dfeb46a40195faef352c71b0e9ec1ae2915c4125f3f2` |
+| King-Abrams-V47-Preview.zip | `311559127ce9529a09e3856307419d1930984371ad1e5055dca656d889d76e34` |
+| pak01_dir.vpk | `e13ca560e52767136953ce8023dee44b76013e74e385cd78f57fae81202c2562` |
 
 Unofficial fan project. Image generation tools were used to create or edit some portraits and background art. See [credits and rights](CREDITS.md).
